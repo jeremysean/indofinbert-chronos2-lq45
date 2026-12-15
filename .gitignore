@@ -1,0 +1,24 @@
+# Data and run outputs are not distributed (see README, "Data availability")
+dataset/
+results/
+
+*.zip
+*.jsonl
+*.parquet
+*.pkl
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.onnx
+
+# Secrets and local environment
+.env
+.env.*
+.venv/
+venv/
+
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/

@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Code for a calibration-gated, presence-controlled evaluation of Chronos-2 with IndoFinBERT news covariates on Indonesian LQ45 stocks"
+type: software
+authors:
+  - family-names: Sitranata
+    given-names: Jeremy Sean
+    affiliation: "Computer Science Department, School of Computer Science, Bina Nusantara University Semarang, Indonesia"
+  - family-names: Pohan
+    given-names: Stevan
+    affiliation: "Computer Science Department, School of Computer Science, Bina Nusantara University Semarang, Indonesia"
+  - family-names: Soebroto
+    given-names: Hans Christian
+    affiliation: "Computer Science Department, School of Computer Science, Bina Nusantara University Semarang, Indonesia"
+  - family-names: Yesmaya
+    given-names: Violitta
+    affiliation: "Computer Science Department, School of Computer Science, Bina Nusantara University Semarang, Indonesia"
+license: MIT
+repository-code: "https://github.com/jeremysean/indofinbert-chronos2-lq45"
+url: "https://github.com/jeremysean/indofinbert-chronos2-lq45"
+abstract: "Kaggle notebooks and analysis scripts that train the IndoFinBERT encoder and run the three experiments of the evaluation protocol. The news corpus and price data are not included."
+keywords:
+  - time-series foundation models
+  - Chronos-2
+  - Indonesian financial news
+  - sentiment covariates
