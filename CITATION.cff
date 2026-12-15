@@ -16,6 +16,7 @@ authors:
     given-names: Violitta
     affiliation: "Computer Science Department, School of Computer Science, Bina Nusantara University Semarang, Indonesia"
 license: MIT
+date-released: 2026-12-15
 repository-code: "https://github.com/jeremysean/indofinbert-chronos2-lq45"
 url: "https://github.com/jeremysean/indofinbert-chronos2-lq45"
 abstract: "Kaggle notebooks and analysis scripts that train the IndoFinBERT encoder and run the three experiments of the evaluation protocol. The news corpus and price data are not included."
