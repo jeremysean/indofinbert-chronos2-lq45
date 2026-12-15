@@ -103,9 +103,10 @@ python analysis/build_multiplicity_correction.py
 | `build_regime_slices.py` | news/no-news, volatility and sector slices |
 | `build_publication_timing_slice.py` | before-close versus after-close news |
 | `build_arb_regime_table.py` | IDX auto-rejection-band conformance table |
+| `build_nss_sign_baseline.py` | zero-parameter `IndoFinBERT-NSS-Sign` and `XLM-R-NSS-Sign` direction baselines (Experiment 3 table) |
 | `build_paper_figures.py` | calibration, leaderboard and mechanism forest plots (needs the other scripts' outputs and the calibration-defect run) |
 
-The last four take path arguments (`--price-csv`, `--part5-dir` and so on); each docstring gives the exact command. Outputs go to `results/derived/`.
+Most scripts other than the first take path arguments (`--price-csv`, `--part5-dir` and so on); each docstring gives the exact command. Outputs go to `results/derived/`.
 
 ## Data availability
 
@@ -121,7 +122,7 @@ The manuscript states that the article URLs and timestamps needed to rebuild the
 ## Status and limitations
 
 - The experiments are frozen. The code is published as it was run, not as a maintained package.
-- All six analysis scripts were run against the author's local copy of the outputs after this layout was created, and each completed without error. Reported numbers were not re-compared after the final trim. The notebooks were tidied for publication (input paths, comments and printed messages) and were not re-run on Kaggle afterwards. Their logic is unchanged from the executed versions.
+- All seven analysis scripts were run against the author's local copy of the outputs after this layout was created, and each completed without error. Reported numbers were not re-compared after the final trim. The notebooks were tidied for publication (input paths, comments and printed messages) and were not re-run on Kaggle afterwards. Their logic is unchanged from the executed versions.
 - Stage 03 is the executed 256-token run and stage 04 is identical to its executed Kaggle source. Stages 01 and 02 differ from the executed Kaggle versions only by extra manifest notes.
 - There is no automated test suite and no dependency lock file. Library versions are recorded only inside the executed notebooks.
 
