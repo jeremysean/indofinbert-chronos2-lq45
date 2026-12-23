@@ -18,6 +18,8 @@ This repository holds the code behind a manuscript that treats both as protocol 
 - paired skill tests against a random-walk (Naive) baseline, with multiplicity correction;
 - an ablation that separates news presence from sentiment polarity.
 
+The IndoFinBERT encoder comes from our earlier paper, published at ICORIS 2026: [IndoFinBERT: Empirical Benchmarking of Domain-Adapted BERT and Multilingual Models for Indonesian Financial Sentiment Classification](https://doi.org/10.1109/ICORIS71889.2026.11768358). That paper covers building and benchmarking the encoder. This repository covers the forecasting work that follows it.
+
 Two of the manuscript's results: a news-presence covariate block improves D+1 WQL skill over the unconditional model by +0.0172 (95% CI [+0.0097, +0.0254]), and adding polarity on top of presence changes it by +0.0003, which the predeclared equivalence test labels `equivalent_within_sesoi`.
 
 ## Repository layout
