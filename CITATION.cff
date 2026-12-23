@@ -25,3 +25,20 @@ keywords:
   - Chronos-2
   - Indonesian financial news
   - sentiment covariates
+references:
+  - type: conference-paper
+    title: "IndoFinBERT: Empirical Benchmarking of Domain-Adapted BERT and Multilingual Models for Indonesian Financial Sentiment Classification"
+    authors:
+      - family-names: Sitranata
+        given-names: Jeremy Sean
+      - family-names: Pohan
+        given-names: Stevan
+      - family-names: Soebroto
+        given-names: Hans Christian
+      - family-names: Yesmaya
+        given-names: Violitta
+    year: 2026
+    doi: 10.1109/ICORIS71889.2026.11768358
+    conference:
+      name: "8th International Conference on Cybernetics and Intelligent Systems (ICORIS)"
+    notes: "Introduces the IndoFinBERT encoder used here."
